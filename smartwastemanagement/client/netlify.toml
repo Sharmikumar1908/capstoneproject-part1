@@ -1,0 +1,11 @@
+# The build script runs Create React App (react-scripts), which outputs to
+# "build", not Vite's "dist". Paths are relative to this directory.
+[build]
+  command = "npm run build"
+  publish = "build"
+
+# Let React Router handle direct visits and refreshes on routes like /login.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
